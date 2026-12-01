@@ -1,3 +1,3 @@
-# React upload assignment
+# React Tailwind assignment
 
-Open [My Media App (upload)](https://users.metropolia.fi/~danielnm/upload/) to view it in the browser.
+Open [My Media App (tailwind)](https://users.metropolia.fi/~danielnm/tailwind/) to view it in the browser.

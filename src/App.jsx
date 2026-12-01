@@ -1,5 +1,4 @@
 import {BrowserRouter, Route, Routes} from 'react-router';
-import './App.css';
 import Home from './views/Home';
 import Layout from './components/Layout';
 import Profile from './views/Profile';
